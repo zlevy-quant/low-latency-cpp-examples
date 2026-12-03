@@ -87,4 +87,5 @@ FIX encode + parse round trip
 These are focused examples, not a trading system. The FIX codec covers the common
 single-order and execution-report fields, not repeating groups or a session layer;
 the pipeline uses synthetic market data. No employer code, data, or measurements
-are used.
+are used. The production low-latency code is private and available on request under
+NDA.
